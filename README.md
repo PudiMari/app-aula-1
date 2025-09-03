@@ -1,12 +1,18 @@
-# React + Vite
+Projeto de Estudo em React (app-aula-01)
+Este é um projeto simples desenvolvido como parte de uma atividade para praticar os conceitos fundamentais do React.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Objetivos da Atividade
+O principal objetivo deste projeto foi a familiarização com o ecossistema React, aplicando os seguintes conceitos:
 
-Currently, two official plugins are available:
+- Criação de Componentes: Divisão da interface em partes reutilizáveis.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Importação e Composição: Montagem da tela principal importando outros componentes.
 
-## Expanding the ESLint configuration
+- Passagem de Props: Envio de dados de um componente pai para um componente filho.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Setup com Vite: Utilização do Vite para um ambiente de desenvolvimento rápido e moderno.
+
+- Estilização Básica: Aplicação de CSS para estruturar o layout visualmente.
+
+Tecnologias Utilizadas
+Vite, React, HTML5 & CSS3
