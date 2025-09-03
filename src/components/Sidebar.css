@@ -1,0 +1,14 @@
+.sidebar {
+    padding-left: 2rem;
+    border-left: 1px solid #e0e0e0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 0.5rem 0;
+    cursor: pointer;
+}

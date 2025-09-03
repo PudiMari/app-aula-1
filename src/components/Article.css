@@ -1,0 +1,20 @@
+.article-card {
+    display: flex;
+    margin-bottom: 2rem;
+    border: 1px solid #e0e0e0;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.article-image-placeholder {
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    background-color: #f0f0f0;
+    border: 1px dashed #ccc;
+    margin-right: 1.5rem;
+}
+
+.article-content h2 {
+    margin-top: 0;
+}
